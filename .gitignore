@@ -30,3 +30,6 @@ go.work.sum
 # Editor/IDE
 # .idea/
 # .vscode/
+hey_linux_amd64
+.gitignore
+hey_linux_amd64:Zone.Identifier
