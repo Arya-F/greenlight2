@@ -33,3 +33,5 @@ go.work.sum
 hey_linux_amd64
 .gitignore
 hey_linux_amd64:Zone.Identifier
+.envrc
+bin/
